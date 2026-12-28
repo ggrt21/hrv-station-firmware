@@ -3,18 +3,16 @@ Firmware release files for Station Meteo Ai (update downloads only, no source co
 
 ## Third-party software and licences
 
-The firmware files in the releases contain the third-party software below. This list was made from the v5.0.2 build. The licences cover these components only, not the station's own code. Full texts are in the [`licenses`](licenses) folder or at the end of this page.
+The firmware files in the releases contain the third-party software below. This list was made from the v5.0.3 build. The licences cover these components only, not the station's own code. Full texts are in the [`licenses`](licenses) folder or at the end of this page.
 
 | Component | Copyright | Licence |
 |---|---|---|
 | [Arduino core for ESP32](https://github.com/espressif/arduino-esp32/tree/3.3.12) 3.3.12, with its WiFi, Network, HTTPClient, NetworkClientSecure, Wire, SPI and Preferences libraries | Arduino, Espressif Systems, Hristo Gochkov, Ivan Grokhotkov, Markus Sattler and others | [LGPL 2.1](licenses/LGPL-2.1.md); some files [Apache 2.0](licenses/Apache-2.0.txt) |
-| [GNU FreeFont](https://www.gnu.org/software/freefont/): FreeSans, FreeSans Bold (converted to bitmaps) | GNU FreeFont contributors | [GPL 3 or later, with font exception](licenses/GNU-FREEFONT.txt) |
+| "StationSans" text fonts, converted from [Liberation Sans](https://github.com/liberationfonts/liberation-fonts) 2.1.5 | Google LLC, Red Hat, Inc. | [SIL Open Font License 1.1](licenses/LIBERATION-OFL-1.1.txt) |
 | [LovyanGFX](https://github.com/lovyan03/LovyanGFX/tree/1.2.32) 1.2.32 | lovyan03, Adafruit Industries, Bodmer and others | [BSD 2-clause and MIT](licenses/LOVYANGFX.txt) |
 | [QRCode](https://github.com/ricmoo/QRCode), in LovyanGFX | Richard Moore | MIT, [text below](#licence-texts) |
 | [result](https://github.com/bitwizeshift/result), in LovyanGFX | Matthew Rodusek | MIT, [text below](#licence-texts) |
 | [ArduinoJson](https://github.com/bblanchon/ArduinoJson/tree/v7.4.3) 7.4.3 | Benoit Blanchon | MIT, [text below](#licence-texts) |
-| [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library/tree/1.12.6) 1.12.6 (font format and converted fonts) | Adafruit Industries | BSD 2-clause, [text below](#licence-texts) |
-| [Adafruit BusIO](https://github.com/adafruit/Adafruit_BusIO/tree/1.17.4) 1.17.4 (used in the build, no code in the firmware) | Adafruit Industries | MIT, [text below](#licence-texts) |
 | [ESP-IDF](https://github.com/espressif/esp-idf/tree/v5.5.5) 5.5.5, with the Wi-Fi, PHY and coexistence libraries, mDNS and network provisioning | Espressif Systems and others | [Apache 2.0](licenses/Apache-2.0.txt) |
 | [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) | The Mbed TLS contributors | [Apache 2.0](licenses/Apache-2.0.txt) |
 | [FreeRTOS kernel](https://www.freertos.org/) | Amazon.com, Inc. or its affiliates | MIT, [text below](#licence-texts) |
@@ -27,6 +25,14 @@ The firmware files in the releases contain the third-party software below. This 
 | [Newlib](https://sourceware.org/newlib/) C library | Red Hat and others | [BSD-style licences](licenses/NEWLIB.txt) |
 | [GCC](https://gcc.gnu.org/) runtime libraries (libgcc, libstdc++) | Free Software Foundation, Inc. | [GPL 3](licenses/GPL-3.0.txt) with the [GCC Runtime Library Exception](licenses/GCC-RUNTIME-EXCEPTION-3.1.txt) |
 | [Mozilla CA certificate list](https://curl.se/docs/caextract.html) | Mozilla | [MPL 2.0](licenses/MPL-2.0.txt) |
+
+**Releases v5.0.2 and older** also contain these, and use FreeSans in place of StationSans:
+
+| Component | Copyright | Licence |
+|---|---|---|
+| [GNU FreeFont](https://www.gnu.org/software/freefont/): FreeSans, FreeSans Bold (converted to bitmaps) | GNU FreeFont contributors | [GPL 3 or later, with font exception](licenses/GNU-FREEFONT.txt) |
+| [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library/tree/1.12.6) 1.12.6 (font format and converted fonts) | Adafruit Industries | BSD 2-clause, [text below](#licence-texts) |
+| [Adafruit BusIO](https://github.com/adafruit/Adafruit_BusIO/tree/1.17.4) 1.17.4 (used in the build, no code in the firmware) | Adafruit Industries | MIT, [text below](#licence-texts) |
 
 Releases v4.5.1 to v4.6.4 also contain [ESP-MQTT](https://github.com/espressif/esp-mqtt) ([Apache 2.0](licenses/Apache-2.0.txt)).
 
