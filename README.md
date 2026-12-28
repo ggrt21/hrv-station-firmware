@@ -34,6 +34,8 @@ Releases v4.5.1 to v4.6.4 also contain [ESP-MQTT](https://github.com/espressif/e
 
 The firmware uses the Arduino core for ESP32. The core and its use are covered by the GNU Lesser General Public License, version 2.1. A copy is in [`licenses/LGPL-2.1.md`](licenses/LGPL-2.1.md), and the source code is at [espressif/arduino-esp32, tag 3.3.12](https://github.com/espressif/arduino-esp32/tree/3.3.12).
 
+**Written offer.** For release v5.0.2 and every later release in this repository, anyone who has received the firmware can ask for the object files of the station's own code, together with the source code of the Arduino core version used and the build settings. With these you can change the Arduino core and relink the firmware for your own use. The offer is valid for at least three years from the date of each release, for no more than the cost of sending the files. To ask, [open an issue](https://github.com/ggrt21/hrv-station-firmware/issues) and name the release.
+
 ### Licence texts
 
 <details>
